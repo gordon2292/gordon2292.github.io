@@ -4,7 +4,7 @@
 
 ## 发布到 GitHub Pages
 
-将本目录的 `index.html`、`style.css`、`app.js` 和 `.nojekyll` 放在仓库根目录，仓库 Settings → Pages → Build and deployment 选择 **Deploy from a branch**，选择 `main` / `(root)`。项目地址通常为 `https://<用户名>.github.io/<仓库名>/`。
+当前版本发布在 `gordon2292/gordon2292.github.io` 仓库的 `memory-island/` 目录，地址为 `https://gordon2292.github.io/memory-island/`。更新时修改该目录内的 `index.html`、`style.css` 和 `app.js` 即可。仓库已有 GitHub Pages 发布设置，不需要调整原主页。
 
 这是纯静态网站。数据使用 `localStorage`，仅存在当前浏览器，不会随 GitHub Pages 账户同步。换设备时，在家长总结页导出 JSON 文件并在新设备导入。导出文件包含练习记录，妥善保管。清除浏览器站点数据会删除未导出的记录。家长页是界面区分，不是账户权限控制。
 
